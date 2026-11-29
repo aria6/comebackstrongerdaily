@@ -1,0 +1,38 @@
+{
+  "title": "The Obstacle Is the Way",
+  "voice": "en-US-AndrewNeural",
+  "fps": 30,
+  "targetSeconds": 60,
+  "scenes": [
+    {
+      "id": "rome",
+      "minSeconds": 9,
+      "text": "Nearly two thousand years ago, a Roman emperor named Marcus Aurelius wrote down a simple idea. What stands in your way becomes your way."
+    },
+    {
+      "id": "water",
+      "minSeconds": 9,
+      "text": "Think of water hitting a rock. It doesn't stop. It goes around, under, over. And in time, it carves right through. Not by force. By refusing to quit."
+    },
+    {
+      "id": "yours",
+      "minSeconds": 7,
+      "text": "Now look at your rocks. No money. No job. No one believing in you. It feels like a dead end."
+    },
+    {
+      "id": "turn",
+      "minSeconds": 12,
+      "text": "No money teaches you to be resourceful. No job pushes you to build your own. And no one believing in you teaches you to believe in yourself."
+    },
+    {
+      "id": "school",
+      "minSeconds": 8,
+      "text": "The thing blocking you is the thing training you. Your hardest season can be your best school. Pay attention to the lesson."
+    },
+    {
+      "id": "outro",
+      "minSeconds": 8,
+      "text": "So stop waiting for the road to clear. It won't. Walk straight into it. The obstacle is the way."
+    }
+  ]
+}

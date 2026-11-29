@@ -1,0 +1,63 @@
+{
+  "generated": false,
+  "fps": 30,
+  "lead": 0.25,
+  "rate": "+0%",
+  "totalFrames": 1800,
+  "scenes": [
+    {
+      "id": "rome",
+      "text": "Nearly two thousand years ago, a Roman emperor named Marcus Aurelius wrote down a simple idea. What stands in your way becomes your way.",
+      "startFrame": 0,
+      "durationInFrames": 297,
+      "audio": "audio/vo/part1/01_rome.mp3",
+      "voDuration": 8.57,
+      "words": []
+    },
+    {
+      "id": "water",
+      "text": "Think of water hitting a rock. It doesn't stop. It goes around, under, over. And in time, it carves right through. Not by force. By refusing to quit.",
+      "startFrame": 297,
+      "durationInFrames": 339,
+      "audio": "audio/vo/part1/02_water.mp3",
+      "voDuration": 10.0,
+      "words": []
+    },
+    {
+      "id": "yours",
+      "text": "Now look at your rocks. No money. No job. No one believing in you. It feels like a dead end.",
+      "startFrame": 636,
+      "durationInFrames": 254,
+      "audio": "audio/vo/part1/03_yours.mp3",
+      "voDuration": 7.14,
+      "words": []
+    },
+    {
+      "id": "turn",
+      "text": "No money teaches you to be resourceful. No job pushes you to build your own. And no one believing in you teaches you to believe in yourself.",
+      "startFrame": 890,
+      "durationInFrames": 378,
+      "audio": "audio/vo/part1/04_turn.mp3",
+      "voDuration": 9.64,
+      "words": []
+    },
+    {
+      "id": "school",
+      "text": "The thing blocking you is the thing training you. Your hardest season can be your best school. Pay attention to the lesson.",
+      "startFrame": 1268,
+      "durationInFrames": 275,
+      "audio": "audio/vo/part1/05_school.mp3",
+      "voDuration": 7.86,
+      "words": []
+    },
+    {
+      "id": "outro",
+      "text": "So stop waiting for the road to clear. It won't. Walk straight into it. The obstacle is the way.",
+      "startFrame": 1543,
+      "durationInFrames": 257,
+      "audio": "audio/vo/part1/06_outro.mp3",
+      "voDuration": 6.79,
+      "words": []
+    }
+  ]
+}
