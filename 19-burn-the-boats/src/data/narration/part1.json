@@ -1,0 +1,38 @@
+{
+  "title": "Burn the Boats",
+  "voice": "en-US-AndrewNeural",
+  "fps": 30,
+  "targetSeconds": 60,
+  "scenes": [
+    {
+      "id": "legend",
+      "minSeconds": 9,
+      "text": "There's an old legend. A commander lands his men on a foreign shore. Then he destroys his own ships. No way back. Only forward."
+    },
+    {
+      "id": "history",
+      "minSeconds": 7,
+      "text": "The real history is messier than the legend. But the lesson stuck for centuries. Burn the boats."
+    },
+    {
+      "id": "why",
+      "minSeconds": 8,
+      "text": "Why? Because when retreat is possible, part of you is always looking at the exit. And you never give everything."
+    },
+    {
+      "id": "yours",
+      "minSeconds": 10,
+      "text": "So what are your boats? The old habits. The people who drag you down. The voice that says, maybe I should just give up."
+    },
+    {
+      "id": "reckless",
+      "minSeconds": 11,
+      "text": "Burning the boats doesn't mean being reckless. It doesn't mean quitting your job tonight. It means deciding, once and for all, there's no going back to the man you were."
+    },
+    {
+      "id": "outro",
+      "minSeconds": 8,
+      "text": "So stop keeping one foot on the boat. Light it up. Don't look back at the smoke. And march forward."
+    }
+  ]
+}

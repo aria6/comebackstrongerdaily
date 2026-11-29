@@ -1,0 +1,63 @@
+{
+  "generated": false,
+  "fps": 30,
+  "lead": 0.25,
+  "rate": "+0%",
+  "totalFrames": 1800,
+  "scenes": [
+    {
+      "id": "legend",
+      "text": "There's an old legend. A commander lands his men on a foreign shore. Then he destroys his own ships. No way back. Only forward.",
+      "startFrame": 0,
+      "durationInFrames": 311,
+      "audio": "audio/vo/part1/01_legend.mp3",
+      "voDuration": 8.57,
+      "words": []
+    },
+    {
+      "id": "history",
+      "text": "The real history is messier than the legend. But the lesson stuck for centuries. Burn the boats.",
+      "startFrame": 311,
+      "durationInFrames": 242,
+      "audio": "audio/vo/part1/02_history.mp3",
+      "voDuration": 6.07,
+      "words": []
+    },
+    {
+      "id": "why",
+      "text": "Why? Because when retreat is possible, part of you is always looking at the exit. And you never give everything.",
+      "startFrame": 553,
+      "durationInFrames": 271,
+      "audio": "audio/vo/part1/03_why.mp3",
+      "voDuration": 7.14,
+      "words": []
+    },
+    {
+      "id": "yours",
+      "text": "So what are your boats? The old habits. The people who drag you down. The voice that says, maybe I should just give up.",
+      "startFrame": 824,
+      "durationInFrames": 331,
+      "audio": "audio/vo/part1/04_yours.mp3",
+      "voDuration": 8.57,
+      "words": []
+    },
+    {
+      "id": "reckless",
+      "text": "Burning the boats doesn't mean being reckless. It doesn't mean quitting your job tonight. It means deciding, once and for all, there's no going back to the man you were.",
+      "startFrame": 1155,
+      "durationInFrames": 374,
+      "audio": "audio/vo/part1/05_reckless.mp3",
+      "voDuration": 10.71,
+      "words": []
+    },
+    {
+      "id": "outro",
+      "text": "So stop keeping one foot on the boat. Light it up. Don't look back at the smoke. And march forward.",
+      "startFrame": 1529,
+      "durationInFrames": 271,
+      "audio": "audio/vo/part1/06_outro.mp3",
+      "voDuration": 7.14,
+      "words": []
+    }
+  ]
+}
