@@ -1,0 +1,72 @@
+{
+  "generated": false,
+  "fps": 30,
+  "lead": 0.25,
+  "rate": "+0%",
+  "totalFrames": 1800,
+  "scenes": [
+    {
+      "id": "broken",
+      "text": "In Japan, there's an old art called kintsugi. When a bowl breaks, they don't throw it away.",
+      "startFrame": 0,
+      "durationInFrames": 217,
+      "audio": "audio/vo/part1/01_broken.mp3",
+      "voDuration": 6.07,
+      "words": []
+    },
+    {
+      "id": "gold",
+      "text": "They put the pieces back together with lacquer and gold. The cracks aren't hidden. They're made to shine.",
+      "startFrame": 217,
+      "durationInFrames": 247,
+      "audio": "audio/vo/part1/02_gold.mp3",
+      "voDuration": 6.43,
+      "words": []
+    },
+    {
+      "id": "value",
+      "text": "And somehow, the repaired bowl becomes more beautiful than it was before. Not in spite of the damage. Because of it.",
+      "startFrame": 464,
+      "durationInFrames": 253,
+      "audio": "audio/vo/part1/03_value.mp3",
+      "voDuration": 7.5,
+      "words": []
+    },
+    {
+      "id": "you",
+      "text": "Now look at your life. Broken marriage. Broken business. Broken body. You think you're ruined. Damaged goods.",
+      "startFrame": 717,
+      "durationInFrames": 276,
+      "audio": "audio/vo/part1/04_you.mp3",
+      "voDuration": 6.07,
+      "words": []
+    },
+    {
+      "id": "repair",
+      "text": "You're not ruined. You're in the middle of the repair. And real repair takes time. Slow, careful, piece by piece.",
+      "startFrame": 993,
+      "durationInFrames": 246,
+      "audio": "audio/vo/part1/05_repair.mp3",
+      "voDuration": 7.14,
+      "words": []
+    },
+    {
+      "id": "lines",
+      "text": "Every hard lesson is gold. Every scar is a line of gold. Every time you got back up, you filled another crack.",
+      "startFrame": 1239,
+      "durationInFrames": 276,
+      "audio": "audio/vo/part1/06_lines.mp3",
+      "voDuration": 7.86,
+      "words": []
+    },
+    {
+      "id": "outro",
+      "text": "So don't hide your cracks. Don't be ashamed of where you broke. Fill them with gold. And let the world see what you survived.",
+      "startFrame": 1515,
+      "durationInFrames": 285,
+      "audio": "audio/vo/part1/07_outro.mp3",
+      "voDuration": 8.57,
+      "words": []
+    }
+  ]
+}

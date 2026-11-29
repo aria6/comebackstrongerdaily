@@ -1,0 +1,43 @@
+{
+  "title": "Kintsugi",
+  "voice": "en-US-AndrewNeural",
+  "fps": 30,
+  "targetSeconds": 60,
+  "scenes": [
+    {
+      "id": "broken",
+      "minSeconds": 7,
+      "text": "In Japan, there's an old art called kintsugi. When a bowl breaks, they don't throw it away."
+    },
+    {
+      "id": "gold",
+      "minSeconds": 8,
+      "text": "They put the pieces back together with lacquer and gold. The cracks aren't hidden. They're made to shine."
+    },
+    {
+      "id": "value",
+      "minSeconds": 8,
+      "text": "And somehow, the repaired bowl becomes more beautiful than it was before. Not in spite of the damage. Because of it."
+    },
+    {
+      "id": "you",
+      "minSeconds": 9,
+      "text": "Now look at your life. Broken marriage. Broken business. Broken body. You think you're ruined. Damaged goods."
+    },
+    {
+      "id": "repair",
+      "minSeconds": 8,
+      "text": "You're not ruined. You're in the middle of the repair. And real repair takes time. Slow, careful, piece by piece."
+    },
+    {
+      "id": "lines",
+      "minSeconds": 9,
+      "text": "Every hard lesson is gold. Every scar is a line of gold. Every time you got back up, you filled another crack."
+    },
+    {
+      "id": "outro",
+      "minSeconds": 9,
+      "text": "So don't hide your cracks. Don't be ashamed of where you broke. Fill them with gold. And let the world see what you survived."
+    }
+  ]
+}
