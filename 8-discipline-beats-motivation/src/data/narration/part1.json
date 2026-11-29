@@ -1,0 +1,43 @@
+{
+  "title": "Discipline Beats Motivation",
+  "voice": "en-US-AndrewNeural",
+  "fps": 30,
+  "targetSeconds": 60,
+  "scenes": [
+    {
+      "id": "liar",
+      "minSeconds": 7,
+      "text": "Motivation is a liar. It shows up when things are easy, and disappears the moment you need it most."
+    },
+    {
+      "id": "wait",
+      "minSeconds": 6,
+      "text": "If you're waiting to feel motivated before you change your life, you'll wait forever."
+    },
+    {
+      "id": "need",
+      "minSeconds": 4,
+      "text": "What you need is discipline. Not a feeling. A decision."
+    },
+    {
+      "id": "routine",
+      "minSeconds": 11,
+      "text": "Wake up at five, even when you're tired. Train, even when you're sore. Work, even when nobody's watching. Go to bed on time, even when your mind won't stop."
+    },
+    {
+      "id": "care",
+      "minSeconds": 7,
+      "text": "Discipline doesn't care how you feel. It doesn't care if it's raining, or if you slept badly. That's exactly why it works."
+    },
+    {
+      "id": "anchor",
+      "minSeconds": 8,
+      "text": "When your mind is broken and your life is a mess, routine becomes your anchor. It keeps you standing when everything else is shaking."
+    },
+    {
+      "id": "outro",
+      "minSeconds": 9,
+      "text": "You don't rise because you feel ready. You rise because you made a promise to yourself. And you keep it. Every single day."
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "generated": false,
+  "fps": 30,
+  "lead": 0.25,
+  "rate": "+0%",
+  "totalFrames": 1800,
+  "scenes": [
+    {
+      "id": "liar",
+      "text": "Motivation is a liar. It shows up when things are easy, and disappears the moment you need it most.",
+      "startFrame": 0,
+      "durationInFrames": 244,
+      "audio": "audio/vo/part1/01_liar.mp3",
+      "voDuration": 6.79,
+      "words": []
+    },
+    {
+      "id": "wait",
+      "text": "If you're waiting to feel motivated before you change your life, you'll wait forever.",
+      "startFrame": 244,
+      "durationInFrames": 199,
+      "audio": "audio/vo/part1/02_wait.mp3",
+      "voDuration": 5.0,
+      "words": []
+    },
+    {
+      "id": "need",
+      "text": "What you need is discipline. Not a feeling. A decision.",
+      "startFrame": 443,
+      "durationInFrames": 147,
+      "audio": "audio/vo/part1/03_need.mp3",
+      "voDuration": 3.57,
+      "words": []
+    },
+    {
+      "id": "routine",
+      "text": "Wake up at five, even when you're tired. Train, even when you're sore. Work, even when nobody's watching. Go to bed on time, even when your mind won't stop.",
+      "startFrame": 590,
+      "durationInFrames": 350,
+      "audio": "audio/vo/part1/04_routine.mp3",
+      "voDuration": 10.36,
+      "words": []
+    },
+    {
+      "id": "care",
+      "text": "Discipline doesn't care how you feel. It doesn't care if it's raining, or if you slept badly. That's exactly why it works.",
+      "startFrame": 940,
+      "durationInFrames": 275,
+      "audio": "audio/vo/part1/05_care.mp3",
+      "voDuration": 7.86,
+      "words": []
+    },
+    {
+      "id": "anchor",
+      "text": "When your mind is broken and your life is a mess, routine becomes your anchor. It keeps you standing when everything else is shaking.",
+      "startFrame": 1215,
+      "durationInFrames": 297,
+      "audio": "audio/vo/part1/06_anchor.mp3",
+      "voDuration": 8.57,
+      "words": []
+    },
+    {
+      "id": "outro",
+      "text": "You don't rise because you feel ready. You rise because you made a promise to yourself. And you keep it. Every single day.",
+      "startFrame": 1512,
+      "durationInFrames": 288,
+      "audio": "audio/vo/part1/07_outro.mp3",
+      "voDuration": 8.21,
+      "words": []
+    }
+  ]
+}
