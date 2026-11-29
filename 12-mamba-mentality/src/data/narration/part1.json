@@ -1,0 +1,43 @@
+{
+  "title": "Mamba Mentality",
+  "voice": "en-US-AndrewNeural",
+  "fps": 30,
+  "targetSeconds": 60,
+  "scenes": [
+    {
+      "id": "hook",
+      "minSeconds": 6,
+      "text": "Kobe Bryant had a name for the way he worked. The Mamba Mentality. He even wrote a book about it."
+    },
+    {
+      "id": "meaning",
+      "minSeconds": 8,
+      "text": "He described it as four a.m. workouts. Doing more than the next guy. Then trusting the work when it's time to perform."
+    },
+    {
+      "id": "work",
+      "minSeconds": 5,
+      "text": "Not talent. Not luck. Work, when nobody else wants to."
+    },
+    {
+      "id": "comeback",
+      "minSeconds": 8,
+      "text": "Now look at your comeback. You don't have the money. You don't have the connections. But you have the same twenty four hours as everyone else."
+    },
+    {
+      "id": "apply",
+      "minSeconds": 10,
+      "text": "So bring that mentality to your life. Wake up before the doubt does. Make one more call. Send one more offer. Do one more set when your body says stop."
+    },
+    {
+      "id": "nobody",
+      "minSeconds": 6,
+      "text": "Nobody watches the four a.m. work. They only see the results."
+    },
+    {
+      "id": "outro",
+      "minSeconds": 8,
+      "text": "Your four a.m. starts now. While the world sleeps, you build. That's the Mamba Mentality."
+    }
+  ]
+}

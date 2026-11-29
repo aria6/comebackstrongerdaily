@@ -1,0 +1,72 @@
+{
+  "generated": false,
+  "fps": 30,
+  "lead": 0.25,
+  "rate": "+0%",
+  "totalFrames": 1800,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Kobe Bryant had a name for the way he worked. The Mamba Mentality. He even wrote a book about it.",
+      "startFrame": 0,
+      "durationInFrames": 250,
+      "audio": "audio/vo/part1/01_hook.mp3",
+      "voDuration": 7.14,
+      "words": []
+    },
+    {
+      "id": "meaning",
+      "text": "He described it as four a.m. workouts. Doing more than the next guy. Then trusting the work when it's time to perform.",
+      "startFrame": 250,
+      "durationInFrames": 271,
+      "audio": "audio/vo/part1/02_meaning.mp3",
+      "voDuration": 7.86,
+      "words": []
+    },
+    {
+      "id": "work",
+      "text": "Not talent. Not luck. Work, when nobody else wants to.",
+      "startFrame": 521,
+      "durationInFrames": 164,
+      "audio": "audio/vo/part1/03_work.mp3",
+      "voDuration": 3.57,
+      "words": []
+    },
+    {
+      "id": "comeback",
+      "text": "Now look at your comeback. You don't have the money. You don't have the connections. But you have the same twenty four hours as everyone else.",
+      "startFrame": 685,
+      "durationInFrames": 313,
+      "audio": "audio/vo/part1/04_comeback.mp3",
+      "voDuration": 9.29,
+      "words": []
+    },
+    {
+      "id": "apply",
+      "text": "So bring that mentality to your life. Wake up before the doubt does. Make one more call. Send one more offer. Do one more set when your body says stop.",
+      "startFrame": 998,
+      "durationInFrames": 356,
+      "audio": "audio/vo/part1/05_apply.mp3",
+      "voDuration": 10.71,
+      "words": []
+    },
+    {
+      "id": "nobody",
+      "text": "Nobody watches the four a.m. work. They only see the results.",
+      "startFrame": 1354,
+      "durationInFrames": 193,
+      "audio": "audio/vo/part1/06_nobody.mp3",
+      "voDuration": 3.93,
+      "words": []
+    },
+    {
+      "id": "outro",
+      "text": "Your four a.m. starts now. While the world sleeps, you build. That's the Mamba Mentality.",
+      "startFrame": 1547,
+      "durationInFrames": 253,
+      "audio": "audio/vo/part1/07_outro.mp3",
+      "voDuration": 5.36,
+      "words": []
+    }
+  ]
+}
