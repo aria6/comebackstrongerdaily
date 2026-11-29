@@ -1,0 +1,38 @@
+{
+  "title": "The Man in the Arena",
+  "voice": "en-US-AndrewNeural",
+  "fps": 30,
+  "targetSeconds": 60,
+  "scenes": [
+    {
+      "id": "paris",
+      "minSeconds": 7,
+      "text": "In 1910, in Paris, Theodore Roosevelt gave a speech. One part of it became legendary. The man in the arena."
+    },
+    {
+      "id": "critic",
+      "minSeconds": 7,
+      "text": "It is not the critic who counts. Not the man who points out how the strong man stumbles."
+    },
+    {
+      "id": "credit",
+      "minSeconds": 11,
+      "text": "The credit belongs to the man who is actually in the arena. Whose face is marred by dust and sweat and blood. Who strives. Who errs. Who comes short, again and again."
+    },
+    {
+      "id": "you",
+      "minSeconds": 9,
+      "text": "That's you. Your face is covered in dust. You've failed in public. People watched you fall, and some of them laughed."
+    },
+    {
+      "id": "stands",
+      "minSeconds": 8,
+      "text": "But look at the critics. Sitting safe in the stands. Never risked anything. Never lost anything. Their opinions cost them nothing."
+    },
+    {
+      "id": "outro",
+      "minSeconds": 10,
+      "text": "Roosevelt said that if the man in the arena fails, at least he fails while daring greatly. So get back in the arena. Dare greatly."
+    }
+  ]
+}

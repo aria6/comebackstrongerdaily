@@ -1,0 +1,63 @@
+{
+  "generated": false,
+  "fps": 30,
+  "lead": 0.25,
+  "rate": "+0%",
+  "totalFrames": 1800,
+  "scenes": [
+    {
+      "id": "paris",
+      "text": "In 1910, in Paris, Theodore Roosevelt gave a speech. One part of it became legendary. The man in the arena.",
+      "startFrame": 0,
+      "durationInFrames": 265,
+      "audio": "audio/vo/part1/01_paris.mp3",
+      "voDuration": 7.14,
+      "words": []
+    },
+    {
+      "id": "critic",
+      "text": "It is not the critic who counts. Not the man who points out how the strong man stumbles.",
+      "startFrame": 265,
+      "durationInFrames": 243,
+      "audio": "audio/vo/part1/02_critic.mp3",
+      "voDuration": 6.43,
+      "words": []
+    },
+    {
+      "id": "credit",
+      "text": "The credit belongs to the man who is actually in the arena. Whose face is marred by dust and sweat and blood. Who strives. Who errs. Who comes short, again and again.",
+      "startFrame": 508,
+      "durationInFrames": 392,
+      "audio": "audio/vo/part1/03_credit.mp3",
+      "voDuration": 11.43,
+      "words": []
+    },
+    {
+      "id": "you",
+      "text": "That's you. Your face is covered in dust. You've failed in public. People watched you fall, and some of them laughed.",
+      "startFrame": 900,
+      "durationInFrames": 298,
+      "audio": "audio/vo/part1/04_you.mp3",
+      "voDuration": 7.5,
+      "words": []
+    },
+    {
+      "id": "stands",
+      "text": "But look at the critics. Sitting safe in the stands. Never risked anything. Never lost anything. Their opinions cost them nothing.",
+      "startFrame": 1198,
+      "durationInFrames": 274,
+      "audio": "audio/vo/part1/05_stands.mp3",
+      "voDuration": 7.5,
+      "words": []
+    },
+    {
+      "id": "outro",
+      "text": "Roosevelt said that if the man in the arena fails, at least he fails while daring greatly. So get back in the arena. Dare greatly.",
+      "startFrame": 1472,
+      "durationInFrames": 328,
+      "audio": "audio/vo/part1/06_outro.mp3",
+      "voDuration": 8.93,
+      "words": []
+    }
+  ]
+}
