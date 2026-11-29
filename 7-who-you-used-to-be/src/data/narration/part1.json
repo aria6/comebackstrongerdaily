@@ -1,0 +1,48 @@
+{
+  "title": "Stop Comparing Yourself to Who You Used to Be",
+  "voice": "en-US-AndrewNeural",
+  "fps": 30,
+  "targetSeconds": 60,
+  "scenes": [
+    {
+      "id": "back",
+      "minSeconds": 7,
+      "text": "You keep looking back. The old car. The old house. The old version of you who had it all."
+    },
+    {
+      "id": "compare",
+      "minSeconds": 5,
+      "text": "Every time you compare, today feels like failure. Stop."
+    },
+    {
+      "id": "gone",
+      "minSeconds": 7,
+      "text": "That man is gone. Let him go. And honestly, he made the mistakes that brought you here."
+    },
+    {
+      "id": "better",
+      "minSeconds": 9,
+      "text": "You don't need to become him again. You need to become someone better. Someone wiser. Someone who knows what losing feels like, and will never be careless again."
+    },
+    {
+      "id": "yesterday",
+      "minSeconds": 6,
+      "text": "Your only competition now is who you were yesterday. Not your old self. Not other people."
+    },
+    {
+      "id": "questions",
+      "minSeconds": 8,
+      "text": "Did you train harder? Earn a little more? Read something useful? Stay disciplined when it was hard? Then you're winning."
+    },
+    {
+      "id": "nobody",
+      "minSeconds": 4,
+      "text": "Even if nobody sees it. Especially when nobody sees it."
+    },
+    {
+      "id": "outro",
+      "minSeconds": 8,
+      "text": "Stop living in the highlight reel of your past. Your best chapter isn't behind you. It's the one you're writing right now."
+    }
+  ]
+}

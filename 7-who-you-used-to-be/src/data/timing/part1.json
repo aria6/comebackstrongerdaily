@@ -1,0 +1,81 @@
+{
+  "generated": false,
+  "fps": 30,
+  "lead": 0.25,
+  "rate": "+0%",
+  "totalFrames": 1800,
+  "scenes": [
+    {
+      "id": "back",
+      "text": "You keep looking back. The old car. The old house. The old version of you who had it all.",
+      "startFrame": 0,
+      "durationInFrames": 235,
+      "audio": "audio/vo/part1/01_back.mp3",
+      "voDuration": 6.79,
+      "words": []
+    },
+    {
+      "id": "compare",
+      "text": "Every time you compare, today feels like failure. Stop.",
+      "startFrame": 235,
+      "durationInFrames": 160,
+      "audio": "audio/vo/part1/02_compare.mp3",
+      "voDuration": 3.21,
+      "words": []
+    },
+    {
+      "id": "gone",
+      "text": "That man is gone. Let him go. And honestly, he made the mistakes that brought you here.",
+      "startFrame": 395,
+      "durationInFrames": 220,
+      "audio": "audio/vo/part1/03_gone.mp3",
+      "voDuration": 6.07,
+      "words": []
+    },
+    {
+      "id": "better",
+      "text": "You don't need to become him again. You need to become someone better. Someone wiser. Someone who knows what losing feels like, and will never be careless again.",
+      "startFrame": 615,
+      "durationInFrames": 330,
+      "audio": "audio/vo/part1/04_better.mp3",
+      "voDuration": 10.0,
+      "words": []
+    },
+    {
+      "id": "yesterday",
+      "text": "Your only competition now is who you were yesterday. Not your old self. Not other people.",
+      "startFrame": 945,
+      "durationInFrames": 202,
+      "audio": "audio/vo/part1/05_yesterday.mp3",
+      "voDuration": 5.71,
+      "words": []
+    },
+    {
+      "id": "questions",
+      "text": "Did you train harder? Earn a little more? Read something useful? Stay disciplined when it was hard? Then you're winning.",
+      "startFrame": 1147,
+      "durationInFrames": 249,
+      "audio": "audio/vo/part1/06_questions.mp3",
+      "voDuration": 7.14,
+      "words": []
+    },
+    {
+      "id": "nobody",
+      "text": "Even if nobody sees it. Especially when nobody sees it.",
+      "startFrame": 1396,
+      "durationInFrames": 138,
+      "audio": "audio/vo/part1/07_nobody.mp3",
+      "voDuration": 3.57,
+      "words": []
+    },
+    {
+      "id": "outro",
+      "text": "Stop living in the highlight reel of your past. Your best chapter isn't behind you. It's the one you're writing right now.",
+      "startFrame": 1534,
+      "durationInFrames": 266,
+      "audio": "audio/vo/part1/08_outro.mp3",
+      "voDuration": 7.86,
+      "words": []
+    }
+  ]
+}
