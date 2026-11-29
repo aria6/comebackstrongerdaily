@@ -1,0 +1,72 @@
+{
+  "generated": false,
+  "fps": 30,
+  "lead": 0.25,
+  "rate": "+0%",
+  "totalFrames": 1800,
+  "scenes": [
+    {
+      "id": "crush",
+      "text": "Right now, the pressure feels like it's crushing you. The bills. The debt. The people counting on you.",
+      "startFrame": 0,
+      "durationInFrames": 233,
+      "audio": "audio/vo/part1/01_crush.mp3",
+      "voDuration": 6.43,
+      "words": []
+    },
+    {
+      "id": "king",
+      "text": "Tennis legend Billie Jean King has a saying for that. Pressure is a privilege. She even wrote a whole book about it.",
+      "startFrame": 233,
+      "durationInFrames": 276,
+      "audio": "audio/vo/part1/02_king.mp3",
+      "voDuration": 7.86,
+      "words": []
+    },
+    {
+      "id": "why",
+      "text": "Think about it. Pressure only shows up when something matters. When you still have something to fight for.",
+      "startFrame": 509,
+      "durationInFrames": 259,
+      "audio": "audio/vo/part1/03_why.mp3",
+      "voDuration": 6.43,
+      "words": []
+    },
+    {
+      "id": "quit",
+      "text": "Nobody feels pressure in a game they've already quit. The man who gave up feels nothing. No stress. No hope.",
+      "startFrame": 768,
+      "durationInFrames": 255,
+      "audio": "audio/vo/part1/04_quit.mp3",
+      "voDuration": 7.14,
+      "words": []
+    },
+    {
+      "id": "you",
+      "text": "But you feel it. That means you're still in the game.",
+      "startFrame": 1023,
+      "durationInFrames": 169,
+      "audio": "audio/vo/part1/05_you.mp3",
+      "voDuration": 3.93,
+      "words": []
+    },
+    {
+      "id": "reframe",
+      "text": "So stop asking, why is this so heavy? Start asking, what is this weight making me into? Every bill you pay is a rep. Every hard day is training.",
+      "startFrame": 1192,
+      "durationInFrames": 350,
+      "audio": "audio/vo/part1/06_reframe.mp3",
+      "voDuration": 10.36,
+      "words": []
+    },
+    {
+      "id": "outro",
+      "text": "Pressure doesn't mean you're losing. It means you're still playing. So pick it up. Carry it. It's a privilege.",
+      "startFrame": 1542,
+      "durationInFrames": 258,
+      "audio": "audio/vo/part1/07_outro.mp3",
+      "voDuration": 6.79,
+      "words": []
+    }
+  ]
+}

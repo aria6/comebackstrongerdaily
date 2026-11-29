@@ -1,0 +1,43 @@
+{
+  "title": "Pressure Is a Privilege",
+  "voice": "en-US-AndrewNeural",
+  "fps": 30,
+  "targetSeconds": 60,
+  "scenes": [
+    {
+      "id": "crush",
+      "minSeconds": 7,
+      "text": "Right now, the pressure feels like it's crushing you. The bills. The debt. The people counting on you."
+    },
+    {
+      "id": "king",
+      "minSeconds": 8,
+      "text": "Tennis legend Billie Jean King has a saying for that. Pressure is a privilege. She even wrote a whole book about it."
+    },
+    {
+      "id": "why",
+      "minSeconds": 8,
+      "text": "Think about it. Pressure only shows up when something matters. When you still have something to fight for."
+    },
+    {
+      "id": "quit",
+      "minSeconds": 7,
+      "text": "Nobody feels pressure in a game they've already quit. The man who gave up feels nothing. No stress. No hope."
+    },
+    {
+      "id": "you",
+      "minSeconds": 5,
+      "text": "But you feel it. That means you're still in the game."
+    },
+    {
+      "id": "reframe",
+      "minSeconds": 9,
+      "text": "So stop asking, why is this so heavy? Start asking, what is this weight making me into? Every bill you pay is a rep. Every hard day is training."
+    },
+    {
+      "id": "outro",
+      "minSeconds": 8,
+      "text": "Pressure doesn't mean you're losing. It means you're still playing. So pick it up. Carry it. It's a privilege."
+    }
+  ]
+}
