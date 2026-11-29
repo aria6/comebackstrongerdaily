@@ -1,0 +1,81 @@
+{
+  "generated": false,
+  "fps": 30,
+  "lead": 0.25,
+  "rate": "+0%",
+  "totalFrames": 1800,
+  "scenes": [
+    {
+      "id": "stop",
+      "text": "Stop telling everyone your sad story. Stop posting quotes about pain. Stop waiting for someone to feel sorry for you.",
+      "startFrame": 0,
+      "durationInFrames": 251,
+      "audio": "audio/vo/part1/01_stop.mp3",
+      "voDuration": 7.14,
+      "words": []
+    },
+    {
+      "id": "pity",
+      "text": "Pity won't pay your bills. Sympathy won't build your body. And likes won't change your life.",
+      "startFrame": 251,
+      "durationInFrames": 204,
+      "audio": "audio/vo/part1/02_pity.mp3",
+      "voDuration": 5.71,
+      "words": []
+    },
+    {
+      "id": "nobody",
+      "text": "Nobody is coming to save you. And the sooner you accept that, the sooner you start saving yourself.",
+      "startFrame": 455,
+      "durationInFrames": 225,
+      "audio": "audio/vo/part1/03_nobody.mp3",
+      "voDuration": 6.43,
+      "words": []
+    },
+    {
+      "id": "silence",
+      "text": "Here's the move. Go quiet. Work in silence. Train in silence. Rebuild in silence.",
+      "startFrame": 680,
+      "durationInFrames": 221,
+      "audio": "audio/vo/part1/04_silence.mp3",
+      "voDuration": 5.0,
+      "words": []
+    },
+    {
+      "id": "talk",
+      "text": "Let people think you're done. Let them talk. While they talk, you work.",
+      "startFrame": 901,
+      "durationInFrames": 191,
+      "audio": "audio/vo/part1/05_talk.mp3",
+      "voDuration": 4.64,
+      "words": []
+    },
+    {
+      "id": "results",
+      "text": "You don't announce your comeback. No posts. No promises. You let the results speak.",
+      "startFrame": 1092,
+      "durationInFrames": 191,
+      "audio": "audio/vo/part1/06_results.mp3",
+      "voDuration": 5.0,
+      "words": []
+    },
+    {
+      "id": "six",
+      "text": "Six months from now, they'll see a different man and wonder what happened. Stronger. Calmer. Richer. You won't need to explain anything.",
+      "startFrame": 1283,
+      "durationInFrames": 267,
+      "audio": "audio/vo/part1/07_six.mp3",
+      "voDuration": 7.86,
+      "words": []
+    },
+    {
+      "id": "outro",
+      "text": "Your silence today is your loudest answer tomorrow. So put the phone down. Close the app. And go to work.",
+      "startFrame": 1550,
+      "durationInFrames": 250,
+      "audio": "audio/vo/part1/08_outro.mp3",
+      "voDuration": 7.14,
+      "words": []
+    }
+  ]
+}

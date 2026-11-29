@@ -1,0 +1,48 @@
+{
+  "title": "You Don't Need Pity. You Need to Move.",
+  "voice": "en-US-AndrewNeural",
+  "fps": 30,
+  "targetSeconds": 60,
+  "scenes": [
+    {
+      "id": "stop",
+      "minSeconds": 8,
+      "text": "Stop telling everyone your sad story. Stop posting quotes about pain. Stop waiting for someone to feel sorry for you."
+    },
+    {
+      "id": "pity",
+      "minSeconds": 6,
+      "text": "Pity won't pay your bills. Sympathy won't build your body. And likes won't change your life."
+    },
+    {
+      "id": "nobody",
+      "minSeconds": 7,
+      "text": "Nobody is coming to save you. And the sooner you accept that, the sooner you start saving yourself."
+    },
+    {
+      "id": "silence",
+      "minSeconds": 7,
+      "text": "Here's the move. Go quiet. Work in silence. Train in silence. Rebuild in silence."
+    },
+    {
+      "id": "talk",
+      "minSeconds": 6,
+      "text": "Let people think you're done. Let them talk. While they talk, you work."
+    },
+    {
+      "id": "results",
+      "minSeconds": 6,
+      "text": "You don't announce your comeback. No posts. No promises. You let the results speak."
+    },
+    {
+      "id": "six",
+      "minSeconds": 8,
+      "text": "Six months from now, they'll see a different man and wonder what happened. Stronger. Calmer. Richer. You won't need to explain anything."
+    },
+    {
+      "id": "outro",
+      "minSeconds": 8,
+      "text": "Your silence today is your loudest answer tomorrow. So put the phone down. Close the app. And go to work."
+    }
+  ]
+}
