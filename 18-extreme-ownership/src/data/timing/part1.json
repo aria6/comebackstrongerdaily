@@ -1,0 +1,63 @@
+{
+  "generated": false,
+  "fps": 30,
+  "lead": 0.25,
+  "rate": "+0%",
+  "totalFrames": 1800,
+  "scenes": [
+    {
+      "id": "seals",
+      "text": "Two former Navy SEAL officers, Jocko Willink and Leif Babin, wrote a book called Extreme Ownership. It's about leadership in war. But it works for life too.",
+      "startFrame": 0,
+      "durationInFrames": 330,
+      "audio": "audio/vo/part1/01_seals.mp3",
+      "voDuration": 9.64,
+      "words": []
+    },
+    {
+      "id": "idea",
+      "text": "The idea is brutal and simple. You own everything in your world. No excuses. No one else to blame.",
+      "startFrame": 330,
+      "durationInFrames": 244,
+      "audio": "audio/vo/part1/02_idea.mp3",
+      "voDuration": 6.79,
+      "words": []
+    },
+    {
+      "id": "blame",
+      "text": "Right now, it's easy to blame. Your ex. Your old partner. The economy. Bad luck. And maybe some of it is true.",
+      "startFrame": 574,
+      "durationInFrames": 289,
+      "audio": "audio/vo/part1/03_blame.mp3",
+      "voDuration": 7.86,
+      "words": []
+    },
+    {
+      "id": "power",
+      "text": "But blame doesn't pay the bills. Blame hands your power to someone else. The moment you say it's their fault, you're waiting on them to fix it.",
+      "startFrame": 863,
+      "durationInFrames": 330,
+      "audio": "audio/vo/part1/04_power.mp3",
+      "voDuration": 9.64,
+      "words": []
+    },
+    {
+      "id": "own",
+      "text": "Ownership takes it back. Say it. This is my life. My mess. My responsibility. And that means it's also my comeback.",
+      "startFrame": 1193,
+      "durationInFrames": 319,
+      "audio": "audio/vo/part1/05_own.mp3",
+      "voDuration": 7.5,
+      "words": []
+    },
+    {
+      "id": "outro",
+      "text": "So stop pointing fingers. Point at the mirror. That man is the only one who can fix this. Then go to work.",
+      "startFrame": 1512,
+      "durationInFrames": 288,
+      "audio": "audio/vo/part1/06_outro.mp3",
+      "voDuration": 7.86,
+      "words": []
+    }
+  ]
+}

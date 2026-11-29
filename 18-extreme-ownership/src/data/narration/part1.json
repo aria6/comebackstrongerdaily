@@ -1,0 +1,38 @@
+{
+  "title": "Extreme Ownership",
+  "voice": "en-US-AndrewNeural",
+  "fps": 30,
+  "targetSeconds": 60,
+  "scenes": [
+    {
+      "id": "seals",
+      "minSeconds": 9,
+      "text": "Two former Navy SEAL officers, Jocko Willink and Leif Babin, wrote a book called Extreme Ownership. It's about leadership in war. But it works for life too."
+    },
+    {
+      "id": "idea",
+      "minSeconds": 7,
+      "text": "The idea is brutal and simple. You own everything in your world. No excuses. No one else to blame."
+    },
+    {
+      "id": "blame",
+      "minSeconds": 9,
+      "text": "Right now, it's easy to blame. Your ex. Your old partner. The economy. Bad luck. And maybe some of it is true."
+    },
+    {
+      "id": "power",
+      "minSeconds": 10,
+      "text": "But blame doesn't pay the bills. Blame hands your power to someone else. The moment you say it's their fault, you're waiting on them to fix it."
+    },
+    {
+      "id": "own",
+      "minSeconds": 10,
+      "text": "Ownership takes it back. Say it. This is my life. My mess. My responsibility. And that means it's also my comeback."
+    },
+    {
+      "id": "outro",
+      "minSeconds": 9,
+      "text": "So stop pointing fingers. Point at the mirror. That man is the only one who can fix this. Then go to work."
+    }
+  ]
+}
