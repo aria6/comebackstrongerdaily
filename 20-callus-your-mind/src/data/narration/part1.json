@@ -1,0 +1,38 @@
+{
+  "title": "Callus Your Mind",
+  "voice": "en-US-AndrewNeural",
+  "fps": 30,
+  "targetSeconds": 60,
+  "scenes": [
+    {
+      "id": "hands",
+      "minSeconds": 8,
+      "text": "Look at a worker's hands. Rough. Calloused. It didn't happen in a day. It happened from showing up, again and again."
+    },
+    {
+      "id": "goggins",
+      "minSeconds": 9,
+      "text": "David Goggins, a retired Navy SEAL and ultramarathon runner, says you can do the same thing to your mind. He calls it callusing your mind."
+    },
+    {
+      "id": "how",
+      "minSeconds": 6,
+      "text": "How? By doing things that make you uncomfortable. On purpose. Every single day."
+    },
+    {
+      "id": "story",
+      "minSeconds": 10,
+      "text": "When he decided to become a SEAL, he weighed nearly three hundred pounds. It took him three attempts to make it through training. The pain didn't stop him. It built him."
+    },
+    {
+      "id": "you",
+      "minSeconds": 10,
+      "text": "You don't need a war or a mountain. Take the cold shower. Run the extra mile. Make the call you're scared to make. Small pain, every day."
+    },
+    {
+      "id": "outro",
+      "minSeconds": 8,
+      "text": "Because life will hit you again. And when it does, it hits a callus, not an open wound. Callus your mind."
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "generated": false,
+  "fps": 30,
+  "lead": 0.25,
+  "rate": "+0%",
+  "totalFrames": 1800,
+  "scenes": [
+    {
+      "id": "hands",
+      "text": "Look at a worker's hands. Rough. Calloused. It didn't happen in a day. It happened from showing up, again and again.",
+      "startFrame": 0,
+      "durationInFrames": 275,
+      "audio": "audio/vo/part1/01_hands.mp3",
+      "voDuration": 7.5,
+      "words": []
+    },
+    {
+      "id": "goggins",
+      "text": "David Goggins, a retired Navy SEAL and ultramarathon runner, says you can do the same thing to your mind. He calls it callusing your mind.",
+      "startFrame": 275,
+      "durationInFrames": 318,
+      "audio": "audio/vo/part1/02_goggins.mp3",
+      "voDuration": 8.93,
+      "words": []
+    },
+    {
+      "id": "how",
+      "text": "How? By doing things that make you uncomfortable. On purpose. Every single day.",
+      "startFrame": 593,
+      "durationInFrames": 209,
+      "audio": "audio/vo/part1/03_how.mp3",
+      "voDuration": 4.64,
+      "words": []
+    },
+    {
+      "id": "story",
+      "text": "When he decided to become a SEAL, he weighed nearly three hundred pounds. It took him three attempts to make it through training. The pain didn't stop him. It built him.",
+      "startFrame": 802,
+      "durationInFrames": 383,
+      "audio": "audio/vo/part1/04_story.mp3",
+      "voDuration": 11.07,
+      "words": []
+    },
+    {
+      "id": "you",
+      "text": "You don't need a war or a mountain. Take the cold shower. Run the extra mile. Make the call you're scared to make. Small pain, every day.",
+      "startFrame": 1185,
+      "durationInFrames": 340,
+      "audio": "audio/vo/part1/05_you.mp3",
+      "voDuration": 9.64,
+      "words": []
+    },
+    {
+      "id": "outro",
+      "text": "Because life will hit you again. And when it does, it hits a callus, not an open wound. Callus your mind.",
+      "startFrame": 1525,
+      "durationInFrames": 275,
+      "audio": "audio/vo/part1/06_outro.mp3",
+      "voDuration": 7.5,
+      "words": []
+    }
+  ]
+}
