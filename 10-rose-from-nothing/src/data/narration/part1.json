@@ -1,0 +1,43 @@
+{
+  "title": "A Man Who Rose From Nothing Is Dangerous",
+  "voice": "en-US-AndrewNeural",
+  "fps": 30,
+  "targetSeconds": 60,
+  "scenes": [
+    {
+      "id": "dangerous",
+      "minSeconds": 7,
+      "text": "There's a man more dangerous than one who never fell. It's the man who lost everything, and got back up."
+    },
+    {
+      "id": "knows",
+      "minSeconds": 10,
+      "text": "He knows what rock bottom feels like. He knows who stays, and who leaves. He knows how fast money disappears, and how slowly trust comes back."
+    },
+    {
+      "id": "doesnt",
+      "minSeconds": 7,
+      "text": "So he doesn't waste time. He doesn't chase approval. He doesn't make the same mistake twice."
+    },
+    {
+      "id": "scar",
+      "minSeconds": 6,
+      "text": "Every scar taught him something. Every loss sharpened him. Every no made him hungrier."
+    },
+    {
+      "id": "forged",
+      "minSeconds": 8,
+      "text": "If you're at the bottom right now, understand this. You're not being destroyed. You're being forged."
+    },
+    {
+      "id": "pain",
+      "minSeconds": 8,
+      "text": "The pain is building a version of you that can't be broken the same way again. Harder to fool. Harder to break. Impossible to stop."
+    },
+    {
+      "id": "outro",
+      "minSeconds": 9,
+      "text": "So keep training. Keep building. Keep paying it off, one step at a time. And when you rise, rise quietly. Let them feel it."
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "generated": false,
+  "fps": 30,
+  "lead": 0.25,
+  "rate": "+0%",
+  "totalFrames": 1800,
+  "scenes": [
+    {
+      "id": "dangerous",
+      "text": "There's a man more dangerous than one who never fell. It's the man who lost everything, and got back up.",
+      "startFrame": 0,
+      "durationInFrames": 246,
+      "audio": "audio/vo/part1/01_dangerous.mp3",
+      "voDuration": 7.14,
+      "words": []
+    },
+    {
+      "id": "knows",
+      "text": "He knows what rock bottom feels like. He knows who stays, and who leaves. He knows how fast money disappears, and how slowly trust comes back.",
+      "startFrame": 246,
+      "durationInFrames": 310,
+      "audio": "audio/vo/part1/02_knows.mp3",
+      "voDuration": 9.29,
+      "words": []
+    },
+    {
+      "id": "doesnt",
+      "text": "So he doesn't waste time. He doesn't chase approval. He doesn't make the same mistake twice.",
+      "startFrame": 556,
+      "durationInFrames": 220,
+      "audio": "audio/vo/part1/03_doesnt.mp3",
+      "voDuration": 5.71,
+      "words": []
+    },
+    {
+      "id": "scar",
+      "text": "Every scar taught him something. Every loss sharpened him. Every no made him hungrier.",
+      "startFrame": 776,
+      "durationInFrames": 189,
+      "audio": "audio/vo/part1/04_scar.mp3",
+      "voDuration": 5.0,
+      "words": []
+    },
+    {
+      "id": "forged",
+      "text": "If you're at the bottom right now, understand this. You're not being destroyed. You're being forged.",
+      "startFrame": 965,
+      "durationInFrames": 249,
+      "audio": "audio/vo/part1/05_forged.mp3",
+      "voDuration": 5.71,
+      "words": []
+    },
+    {
+      "id": "pain",
+      "text": "The pain is building a version of you that can't be broken the same way again. Harder to fool. Harder to break. Impossible to stop.",
+      "startFrame": 1214,
+      "durationInFrames": 298,
+      "audio": "audio/vo/part1/06_pain.mp3",
+      "voDuration": 8.93,
+      "words": []
+    },
+    {
+      "id": "outro",
+      "text": "So keep training. Keep building. Keep paying it off, one step at a time. And when you rise, rise quietly. Let them feel it.",
+      "startFrame": 1512,
+      "durationInFrames": 288,
+      "audio": "audio/vo/part1/07_outro.mp3",
+      "voDuration": 8.57,
+      "words": []
+    }
+  ]
+}
