@@ -1,0 +1,63 @@
+{
+  "generated": false,
+  "fps": 30,
+  "lead": 0.25,
+  "rate": "+0%",
+  "totalFrames": 1800,
+  "scenes": [
+    {
+      "id": "latin",
+      "text": "Amor fati. It's Latin for love of fate. The philosopher Friedrich Nietzsche called it his formula for greatness.",
+      "startFrame": 0,
+      "durationInFrames": 252,
+      "audio": "audio/vo/part1/01_latin.mp3",
+      "voDuration": 6.43,
+      "words": []
+    },
+    {
+      "id": "meaning",
+      "text": "It means you don't just accept what happened to you. You don't just survive it. You love it, because it made you. Every part of it.",
+      "startFrame": 252,
+      "durationInFrames": 312,
+      "audio": "audio/vo/part1/02_meaning.mp3",
+      "voDuration": 9.29,
+      "words": []
+    },
+    {
+      "id": "hard",
+      "text": "That sounds crazy when you've lost everything. How do you love the divorce? The bankruptcy? The nights you couldn't sleep?",
+      "startFrame": 564,
+      "durationInFrames": 282,
+      "audio": "audio/vo/part1/03_hard.mp3",
+      "voDuration": 7.14,
+      "words": []
+    },
+    {
+      "id": "because",
+      "text": "Because without them, you'd still be the old you. Comfortable. Careless. Asleep. The fall woke you up. The pain gave you hunger.",
+      "startFrame": 846,
+      "durationInFrames": 341,
+      "audio": "audio/vo/part1/04_because.mp3",
+      "voDuration": 7.86,
+      "words": []
+    },
+    {
+      "id": "fuel",
+      "text": "Every bad thing that happened is now fuel. The betrayal. The shame. The empty bank account. You can't change it. But you can use every bit of it.",
+      "startFrame": 1187,
+      "durationInFrames": 332,
+      "audio": "audio/vo/part1/05_fuel.mp3",
+      "voDuration": 10.0,
+      "words": []
+    },
+    {
+      "id": "outro",
+      "text": "So stop wishing it never happened. Stop asking, why me? Look at it, and say, this was meant for me. Amor fati.",
+      "startFrame": 1519,
+      "durationInFrames": 281,
+      "audio": "audio/vo/part1/06_outro.mp3",
+      "voDuration": 7.86,
+      "words": []
+    }
+  ]
+}

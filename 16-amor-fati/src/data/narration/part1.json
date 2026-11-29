@@ -1,0 +1,38 @@
+{
+  "title": "Amor Fati",
+  "voice": "en-US-AndrewNeural",
+  "fps": 30,
+  "targetSeconds": 60,
+  "scenes": [
+    {
+      "id": "latin",
+      "minSeconds": 8,
+      "text": "Amor fati. It's Latin for love of fate. The philosopher Friedrich Nietzsche called it his formula for greatness."
+    },
+    {
+      "id": "meaning",
+      "minSeconds": 9,
+      "text": "It means you don't just accept what happened to you. You don't just survive it. You love it, because it made you. Every part of it."
+    },
+    {
+      "id": "hard",
+      "minSeconds": 9,
+      "text": "That sounds crazy when you've lost everything. How do you love the divorce? The bankruptcy? The nights you couldn't sleep?"
+    },
+    {
+      "id": "because",
+      "minSeconds": 11,
+      "text": "Because without them, you'd still be the old you. Comfortable. Careless. Asleep. The fall woke you up. The pain gave you hunger."
+    },
+    {
+      "id": "fuel",
+      "minSeconds": 10,
+      "text": "Every bad thing that happened is now fuel. The betrayal. The shame. The empty bank account. You can't change it. But you can use every bit of it."
+    },
+    {
+      "id": "outro",
+      "minSeconds": 9,
+      "text": "So stop wishing it never happened. Stop asking, why me? Look at it, and say, this was meant for me. Amor fati."
+    }
+  ]
+}
