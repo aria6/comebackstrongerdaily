@@ -1,0 +1,72 @@
+{
+  "generated": false,
+  "fps": 30,
+  "lead": 0.25,
+  "rate": "+0%",
+  "totalFrames": 1800,
+  "scenes": [
+    {
+      "id": "proverb",
+      "text": "There's a Japanese proverb. Fall seven times. Stand up eight.",
+      "startFrame": 0,
+      "durationInFrames": 191,
+      "audio": "audio/vo/part1/01_proverb.mp3",
+      "voDuration": 3.57,
+      "words": []
+    },
+    {
+      "id": "math",
+      "text": "Read it again. You can't stand up eight times unless you fell seven. The falling is part of the count.",
+      "startFrame": 191,
+      "durationInFrames": 251,
+      "audio": "audio/vo/part1/02_math.mp3",
+      "voDuration": 7.14,
+      "words": []
+    },
+    {
+      "id": "daruma",
+      "text": "In Japan, there's a little doll called Daruma. Push it over, and it rolls right back up. It's built that way. Heavy at the bottom.",
+      "startFrame": 442,
+      "durationInFrames": 300,
+      "audio": "audio/vo/part1/03_daruma.mp3",
+      "voDuration": 8.93,
+      "words": []
+    },
+    {
+      "id": "count",
+      "text": "Now count your falls. The job. The money. The marriage. Maybe more than seven. That's not your shame. That's your count.",
+      "startFrame": 742,
+      "durationInFrames": 281,
+      "audio": "audio/vo/part1/04_count.mp3",
+      "voDuration": 7.5,
+      "words": []
+    },
+    {
+      "id": "weight",
+      "text": "So build your weight at the bottom. Habits. Faith. Discipline. The things that pull you back up when life knocks you down.",
+      "startFrame": 1023,
+      "durationInFrames": 281,
+      "audio": "audio/vo/part1/05_weight.mp3",
+      "voDuration": 7.86,
+      "words": []
+    },
+    {
+      "id": "stayed",
+      "text": "Nobody remembers how many times you fell. They remember the time you stood up, and stayed up. Be that man.",
+      "startFrame": 1304,
+      "durationInFrames": 246,
+      "audio": "audio/vo/part1/06_stayed.mp3",
+      "voDuration": 7.14,
+      "words": []
+    },
+    {
+      "id": "outro",
+      "text": "Fall seven times. Stand up eight. And if you fall again, you already know what to do. Stand up nine.",
+      "startFrame": 1550,
+      "durationInFrames": 250,
+      "audio": "audio/vo/part1/07_outro.mp3",
+      "voDuration": 7.14,
+      "words": []
+    }
+  ]
+}

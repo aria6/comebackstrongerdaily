@@ -1,0 +1,43 @@
+{
+  "title": "Fall Seven Times, Stand Up Eight",
+  "voice": "en-US-AndrewNeural",
+  "fps": 30,
+  "targetSeconds": 60,
+  "scenes": [
+    {
+      "id": "proverb",
+      "minSeconds": 6,
+      "text": "There's a Japanese proverb. Fall seven times. Stand up eight."
+    },
+    {
+      "id": "math",
+      "minSeconds": 8,
+      "text": "Read it again. You can't stand up eight times unless you fell seven. The falling is part of the count."
+    },
+    {
+      "id": "daruma",
+      "minSeconds": 9,
+      "text": "In Japan, there's a little doll called Daruma. Push it over, and it rolls right back up. It's built that way. Heavy at the bottom."
+    },
+    {
+      "id": "count",
+      "minSeconds": 9,
+      "text": "Now count your falls. The job. The money. The marriage. Maybe more than seven. That's not your shame. That's your count."
+    },
+    {
+      "id": "weight",
+      "minSeconds": 9,
+      "text": "So build your weight at the bottom. Habits. Faith. Discipline. The things that pull you back up when life knocks you down."
+    },
+    {
+      "id": "stayed",
+      "minSeconds": 7,
+      "text": "Nobody remembers how many times you fell. They remember the time you stood up, and stayed up. Be that man."
+    },
+    {
+      "id": "outro",
+      "minSeconds": 8,
+      "text": "Fall seven times. Stand up eight. And if you fall again, you already know what to do. Stand up nine."
+    }
+  ]
+}
